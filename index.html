@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Karma Is a Cat</title>
+    <meta name="description" content="Your daily dose of cats, cosmic wisdom, and Taylor Swift.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <div class="header-cat">
+                <svg width="201" height="175" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" overflow="hidden">
+                    <g transform="translate(-179 -229)">
+                        <path fill="#ad727f" d="M185.186 73.8591 184.206 72.8772C183.894 72.566 183.733 72.1356 183.762 71.6963L184.503 60.8297C184.723 57.6257 183.659 54.4658 181.547 52.0464L179.166 49.3246 182.908 41.7305C183.312 40.9123 182.975 39.9217 182.157 39.5183 181.93 39.4063 181.681 39.3481 181.428 39.3478 181.073 39.3506 180.729 39.4689 180.448 39.6849L171.011 46.7262 171.011 36.8018C171.015 35.9091 170.294 35.1825 169.401 35.1792 169.394 35.179 169.386 35.1792 169.378 35.1792 168.922 35.1786 168.488 35.3747 168.187 35.7173L161.577 43.058C160.909 43.7977 160.095 44.3921 159.188 44.8042L154.833 46.7744C149.422 49.2228 144.904 53.2903 141.904 58.4156L132.744 74.0832C131.209 76.7087 128.522 78.4534 125.499 78.7878L113.395 80.1278C105.436 81.1301 97.8326 84.0232 91.2205 88.5656L84.3446 93.2912C78.3933 97.3856 73.3945 102.714 69.6884 108.915L63.4071 119.423C61.1318 123.403 57.5827 126.501 53.332 128.217 47.5229 130.443 41.3354 131.513 35.1164 131.368 30.0361 131.333 24.9692 130.843 19.9765 129.903 19.6057 129.84 19.2302 129.81 18.8542 129.812 15.3852 129.809 12.5697 132.617 12.5656 136.086 12.5621 139.127 14.7363 141.733 17.7278 142.275 23.5145 143.356 29.3866 143.917 35.2734 143.949 43.6654 144.139 51.9991 142.511 59.7033 139.178L60.3021 138.849 60.3021 157.031C60.3021 160.5 63.1142 163.312 66.5833 163.312L72.8646 163.312C76.3337 163.312 79.1458 160.5 79.1458 157.031 79.1458 153.562 76.3337 150.75 72.8646 150.75L72.8646 150.162 83.3333 150.162 83.3333 157.031C83.3333 160.5 86.1455 163.312 89.6146 163.312L114.74 163.312C118.209 163.312 121.021 160.5 121.021 157.031 121.021 153.562 118.209 150.75 114.74 150.75L95.8958 150.75 95.8958 150.151C103.308 150.107 110.508 147.673 116.427 143.213L118.502 141.646C120.19 140.371 122.024 139.303 123.967 138.466L131.714 135.126C134.92 133.752 138.261 132.716 141.682 132.034L157.341 147.387C159.853 149.78 163.829 149.684 166.222 147.173 168.566 144.712 168.528 140.832 166.135 138.418L152.35 124.901 153.644 122.227 175.305 130.503C178.586 131.631 182.16 129.885 183.287 126.604 184.359 123.483 182.834 120.065 179.795 118.778L159.408 110.969 161.847 106.612C163.329 103.962 164.269 101.044 164.611 98.0273L165.622 89.0744C165.835 87.1852 167.433 85.7577 169.334 85.7579L174.095 85.7579C176.341 85.7581 178.528 85.0397 180.337 83.7081L184.688 80.5047C186.641 79.0623 187.056 76.3094 185.613 74.356 185.483 74.1799 185.341 74.0139 185.186 73.8591ZM159.211 89.8512 138.625 76.47 141.799 71.043 161.219 83.6621C160.213 85.0446 159.581 86.6626 159.383 88.3604Z" transform="matrix(1 0 0 1.00498 179 229)"/>
+                    </g>
+                </svg>
+            </div>
+            <h1>Karma is a Cat</h1>
+            <p id="current-date" class="date"></p>
+        </header>
+
+        <!-- Today's Cat -->
+        <section class="card cat-card">
+            <div class="section-heading">
+                <h2>✦ Today's Cat ✦</h2>
+            </div>
+
+            <div class="cat-image-wrapper">
+                <img id="cat-image" src="https://cataas.com/cat" alt="A random cat">
+            </div>
+
+            <p class="card-description">
+                Meow!
+            </p>
+
+            <button id="new-cat-button" class="button">
+                Show me another cat! ♡
+            </button>
+        </section>
+
+        <!-- Daily Horoscope -->
+        <section class="card horoscope-card">
+            <div class="section-heading">
+                <h2>☽ Your Daily Horoscope ☾</h2>
+            </div>
+
+            <div id="sign-selector">
+                <label for="zodiac-sign">Star sign:</label>
+
+                <select id="zodiac-sign">
+                    <option value="">Choose your sign...</option>
+                    <option value="aries">Aries ♈</option>
+                    <option value="taurus">Taurus ♉</option>
+                    <option value="gemini">Gemini ♊</option>
+                    <option value="cancer">Cancer ♋</option>
+                    <option value="leo">Leo ♌</option>
+                    <option value="virgo">Virgo ♍</option>
+                    <option value="libra" selected>Libra ♎</option>
+                    <option value="scorpio">Scorpio ♏</option>
+                    <option value="sagittarius">Sagittarius ♐</option>
+                    <option value="capricorn">Capricorn ♑</option>
+                    <option value="aquarius">Aquarius ♒</option>
+                    <option value="pisces">Pisces ♓</option>
+                </select>
+            </div>
+
+            <div id="horoscope-result" class="horoscope-result">
+                <p>Select your star sign above!</p>
+            </div>
+
+            <p class="attribution">
+                Horoscopes provided by
+                <a href="https://zodiactimeline.com" target="_blank" rel="noopener noreferrer">
+                    Zodiac Timeline
+                </a>
+            </p>
+        </section>
+
+        <!-- Taylor Swift Song of the Day -->
+        <section class="card song-card">
+            <div class="section-heading">
+                <h2>✧ Today's Taylor Song ✧</h2>
+            </div>
+
+            <div class="song-content">
+                <div class="song-decoration">💿</div>
+
+                <p class="song-label">Your soundtrack for today</p>
+
+                <h3 id="song-title">Loading your song...♡</h3>
+                <p id="song-album" class="song-album"></p>
+
+                <a id="song-link"
+                   class="button song-button"
+                   href="#"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Listen to today's song ♡
+                </a>
+            </div>
+        </section>
+
+        <footer>
+            <p>Made with ♡ for Christmas 2026.</p>
+            <p>
+                <a href="https://github.com/ally-garton" target="_blank" rel="noopener noreferrer" title="Ally Garton on GitHub">
+                    <svg style="width: 36px; height: 36px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                        <path fill="#ad727f" d="M280.5 426.5C214.5 418.5 168 371 168 309.5C168 284.5 177 257.5 192 239.5C185.5 223 186.5 188 194 173.5C214 171 241 181.5 257 196C276 190 296 187 320.5 187C345 187 365 190 383 195.5C398.5 181.5 426 171 446 173.5C453 187 454 222 447.5 239C463.5 258 472 283.5 472 309.5C472 371 425.5 417.5 358.5 426C375.5 437 387 461 387 488.5L387 540.5C387 555.5 399.5 564 414.5 558C505 523.5 576 433 576 321C576 179.5 461 64 319.5 64C178 64 64 179.5 64 321C64 432 134.5 524 229.5 558.5C243 563.5 256 554.5 256 541L256 501C249 504 240 506 232 506C199 506 179.5 488 165.5 454.5C160 441 154 433 142.5 431.5C136.5 431 134.5 428.5 134.5 425.5C134.5 419.5 144.5 415 154.5 415C169 415 181.5 424 194.5 442.5C204.5 457 215 463.5 227.5 463.5C240 463.5 248 459 259.5 447.5C268 439 274.5 431.5 280.5 426.5z"/>
+                    </svg>
+                </a>
+            </p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
