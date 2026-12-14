@@ -120,9 +120,7 @@ zodiacSelect.addEventListener("change", () => {
     loadHoroscope(sign);
 });
 
-if (savedSign) {
-    loadHoroscope(savedSign);
-}
+loadHoroscope(zodiacSelect.value);
 
 
 const taylorSongs = [
